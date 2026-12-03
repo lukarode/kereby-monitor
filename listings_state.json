@@ -1,16 +1,4 @@
 {
-  "27113": {
-    "address": "Strandboulevarden 61, 5. th, 2100 København Ø",
-    "lat": "55.70370866",
-    "lng": "12.58744281",
-    "rent": "24990",
-    "req": "Penthouse|Tagterrasse",
-    "rooms": "4",
-    "size": "126",
-    "state": "reserved",
-    "url": "",
-    "zip": "2100"
-  },
   "27602": {
     "address": "Christian IX's Gade 5, 2. tv, 1111 København K",
     "lat": "55.68217824",
@@ -75,30 +63,6 @@
     "url": "",
     "zip": "2200"
   },
-  "28119": {
-    "address": "Nørrebrogade 176, 2. tv, 2200 København N",
-    "lat": "55.69674102",
-    "lng": "12.54553901",
-    "rent": "23678",
-    "req": "Elevator",
-    "rooms": "5",
-    "size": "143",
-    "state": "completed",
-    "url": "",
-    "zip": "2200"
-  },
-  "28142": {
-    "address": "Gersonsvej 55, st. th, 2900 Hellerup",
-    "lat": "55.73760886",
-    "lng": "12.56598684",
-    "rent": "15656",
-    "req": "Altan",
-    "rooms": "3",
-    "size": "96",
-    "state": "completed",
-    "url": "",
-    "zip": "2900"
-  },
   "28170": {
     "address": "Allersgade 1, 2. tv, 2200 København N",
     "booking": {
@@ -117,18 +81,6 @@
     "url": "",
     "zip": "2200"
   },
-  "28183": {
-    "address": "Sundbyvester Plads 9, 1. tv, 2300 København S",
-    "lat": "55.64599436",
-    "lng": "12.61322435",
-    "rent": "10012",
-    "req": "",
-    "rooms": "3",
-    "size": "63",
-    "state": "completed",
-    "url": "",
-    "zip": "2300"
-  },
   "28189": {
     "address": "Helgolandsgade 2, 5. th, 1653 København V",
     "booking": {
@@ -146,42 +98,6 @@
     "state": "completed",
     "url": "",
     "zip": "1653"
-  },
-  "28218": {
-    "address": "Lyongade 14, 5. tv, 2300 København S",
-    "lat": "55.65979587",
-    "lng": "12.60805221",
-    "rent": "27225",
-    "req": "Altan",
-    "rooms": "5",
-    "size": "121",
-    "state": "completed",
-    "url": "",
-    "zip": "2300"
-  },
-  "28231": {
-    "address": "Tyrolsgade 9, 1. tv, 2300 København S",
-    "lat": "55.65924991",
-    "lng": "12.60829237",
-    "rent": "14934",
-    "req": "Delevenlig",
-    "rooms": "3",
-    "size": "93",
-    "state": "completed",
-    "url": "",
-    "zip": "2300"
-  },
-  "28246": {
-    "address": "Bøhmensgade 9, 3. th, 2300 København S",
-    "lat": "55.66443707",
-    "lng": "12.60826243",
-    "rent": "9367",
-    "req": "",
-    "rooms": "3",
-    "size": "57",
-    "state": "completed",
-    "url": "",
-    "zip": "2300"
   },
   "28250": {
     "address": "Åboulevard 48, 5. th, 2200 København N",
@@ -314,42 +230,6 @@
     "url": "",
     "zip": "2000"
   },
-  "28389": {
-    "address": "Kronprinsensgade 10, 3., 1114 København K",
-    "lat": "55.68068008",
-    "lng": "12.57949421",
-    "rent": "25777",
-    "req": "",
-    "rooms": "4",
-    "size": "154",
-    "state": "reserved",
-    "url": "",
-    "zip": "1114"
-  },
-  "28403": {
-    "address": "Lillegrund 10A, st. th, 2300 København S",
-    "lat": "55.65788091",
-    "lng": "12.61319108",
-    "rent": "11888",
-    "req": "",
-    "rooms": "3",
-    "size": "75",
-    "state": "completed",
-    "url": "",
-    "zip": "2300"
-  },
-  "28425": {
-    "address": "Norgesgade 7, 2. th, 2300 København S",
-    "lat": "55.66387062",
-    "lng": "12.59917914",
-    "rent": "7808",
-    "req": "",
-    "rooms": "2",
-    "size": "48",
-    "state": "completed",
-    "url": "",
-    "zip": "2300"
-  },
   "28435": {
     "address": "Lyongade 12, 3. th, 2300 København S",
     "lat": "55.65971835",
@@ -361,18 +241,6 @@
     "state": "completed",
     "url": "",
     "zip": "2300"
-  },
-  "28441": {
-    "address": "Nørrebrogade 41, 3. th, 2200 København N",
-    "lat": "55.68866209",
-    "lng": "12.55827079",
-    "rent": "20447",
-    "req": "Delevenlig",
-    "rooms": "4",
-    "size": "127",
-    "state": "completed",
-    "url": "",
-    "zip": "2200"
   },
   "28468": {
     "address": "Sommerstedgade 12, 1. th, 1718 København V",
@@ -408,30 +276,6 @@
     "url": "",
     "zip": "1663"
   },
-  "28528": {
-    "address": "Englandsvej 2, 3. tv, 2300 København S",
-    "lat": "55.65813233",
-    "lng": "12.60720697",
-    "rent": "14803",
-    "req": "Delevenlig",
-    "rooms": "3",
-    "size": "91",
-    "state": "reserved",
-    "url": "",
-    "zip": "2300"
-  },
-  "28540": {
-    "address": "Herluf Trolles Gade 3, 3. tv, 1052 København K",
-    "lat": "55.67931788",
-    "lng": "12.58899752",
-    "rent": "28685",
-    "req": "",
-    "rooms": "6",
-    "size": "175",
-    "state": "reserved",
-    "url": "",
-    "zip": "1052"
-  },
   "28549": {
     "address": "Nygårdsvej 16, 1. th, 2100 København Ø",
     "booking": {
@@ -445,7 +289,7 @@
     "req": "",
     "rooms": "3",
     "size": "85",
-    "state": "reserved",
+    "state": "completed",
     "url": "",
     "zip": "2100"
   },
@@ -459,10 +303,10 @@
     "lat": "55.70756836",
     "lng": "12.56584465",
     "rent": "18108",
-    "req": "Delevenlig",
+    "req": "Delevenlig|Elevator",
     "rooms": "4",
     "size": "108",
-    "state": "reserved",
+    "state": "completed",
     "url": "",
     "zip": "2100"
   },
@@ -474,7 +318,7 @@
     "req": "",
     "rooms": "3",
     "size": "74",
-    "state": "reserved",
+    "state": "completed",
     "url": "",
     "zip": "2300"
   },
@@ -486,7 +330,7 @@
     "req": "",
     "rooms": "3",
     "size": "67",
-    "state": "reserved",
+    "state": "completed",
     "url": "",
     "zip": "2500"
   },
@@ -503,7 +347,7 @@
     "req": "",
     "rooms": "4",
     "size": "96",
-    "state": "reserved",
+    "state": "completed",
     "url": "",
     "zip": "2200"
   },
@@ -512,11 +356,83 @@
     "lat": "55.70721976",
     "lng": "12.5661535",
     "rent": "26227",
-    "req": "",
+    "req": "Elevator",
     "rooms": "5",
     "size": "160",
     "state": "available",
     "url": "https://kereby.dk/bolig/jagtvej-183-1-tv-2100-kobenhavn/",
     "zip": "2100"
+  },
+  "28666": {
+    "address": "Sølvgade 14, 3. th, 1307 København K",
+    "lat": "55.68623489",
+    "lng": "12.58340314",
+    "rent": "25570",
+    "req": "",
+    "rooms": "6",
+    "size": "158",
+    "state": "reserved",
+    "url": "",
+    "zip": "1307"
+  },
+  "28682": {
+    "address": "Drogdensgade 4, 5., 2300 København S",
+    "lat": "55.65950481",
+    "lng": "12.60762426",
+    "rent": "22050",
+    "req": "Altan",
+    "rooms": "4",
+    "size": "98",
+    "state": "reserved",
+    "url": "",
+    "zip": "2300"
+  },
+  "28761": {
+    "address": "Bredegrund 42, st. th, 2300 København S",
+    "lat": "55.65818115",
+    "lng": "12.61323404",
+    "rent": "10324",
+    "req": "",
+    "rooms": "3",
+    "size": "66",
+    "state": "reserved",
+    "url": "",
+    "zip": "2300"
+  },
+  "28766": {
+    "address": "Nørrebrogade 28, 3., 2200 København N",
+    "lat": "55.68860743",
+    "lng": "12.55913189",
+    "rent": "16456",
+    "req": "",
+    "rooms": "3",
+    "size": "95",
+    "state": "reserved",
+    "url": "",
+    "zip": "2200"
+  },
+  "28805": {
+    "address": "Dantes Plads 4, 4. th, 1556 København V",
+    "lat": "55.67377541",
+    "lng": "12.57328694",
+    "rent": "32373",
+    "req": "Altan",
+    "rooms": "6",
+    "size": "196",
+    "state": "available",
+    "url": "https://kereby.dk/bolig/dantes-plads-4-4-th-1556-kobenhavn-v/",
+    "zip": "1556"
+  },
+  "28813": {
+    "address": "Sortedam Dossering 45, 5. tv, 2200 København N",
+    "lat": "55.69180614",
+    "lng": "12.56852361",
+    "rent": "24938",
+    "req": "Penthouse|Tagterrasse",
+    "rooms": "3",
+    "size": "114",
+    "state": "available",
+    "url": "https://kereby.dk/bolig/sortedam-dossering-45-5-tv-2200-kobenhavn-n/",
+    "zip": "2200"
   }
 }
